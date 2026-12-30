@@ -1,0 +1,4 @@
+sudo su - dev -c "echo 'hello from dev' > /srv/project/notes.txt"
+sudo su - tester -c "cat /srv/project/notes.txt"
+sudo useradd -m guest1
+sudo su - guest1 -c "ls /srv/project"
