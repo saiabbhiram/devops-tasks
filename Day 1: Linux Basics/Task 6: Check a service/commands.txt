@@ -1,0 +1,5 @@
+systemctl status cron --no-pager
+sudo systemctl stop cron
+systemctl is-active cron
+sudo systemctl start cron
+systemctl is-ative cron
