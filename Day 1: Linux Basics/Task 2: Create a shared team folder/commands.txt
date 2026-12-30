@@ -1,0 +1,4 @@
+sudo mkdir -p /srv/project
+sudo chown root:devteam /srv/project
+sudo chmod 2770 /srv/project
+ls -ld /srv/project
