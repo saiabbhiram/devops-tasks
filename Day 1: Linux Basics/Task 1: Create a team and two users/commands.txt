@@ -1,0 +1,7 @@
+sudo groupadd devteam
+sudo useradd -m -s /bin/bash dev
+sudo useradd -m -s /bin/bash tester
+sudo usermod -aG devteam dev
+sudo usermod -aG devteam tester
+id dev
+id tester
