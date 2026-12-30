@@ -1,0 +1,2 @@
+grep "^dev:" /etc/passwd
+sudo find /srv/project -name "*.txt"
